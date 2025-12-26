@@ -6,7 +6,7 @@
 :root {
   font-family: "Alice", serif;
   line-height: 150%;
-  color: #573A37;
+  color: #573a37;
 }
 
 body {
@@ -18,7 +18,7 @@ body {
   box-sizing: border-box;
   width: 800px;
   padding: 24px;
-  background-color: #F0E8C2;
+  background-color: #f0e8c2;
   border-radius: 24px;
   margin: 48px auto 25px;
 }
@@ -45,11 +45,12 @@ h1 {
 }
 
 h2 {
-  font-size: 24px ;
+  font-size: 24px;
 }
 
-h1, h2 {
-  color: #291B1A;
+h1,
+h2 {
+  color: #291b1a;
   margin-bottom: 5px;
   line-height: 150%;
 }
@@ -59,7 +60,7 @@ ul {
 }
 
 footer {
-  color: #F0E8C2;
+  color: #f0e8c2;
   padding-bottom: 45px;
   text-align: center;
 }
